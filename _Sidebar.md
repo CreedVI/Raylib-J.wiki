@@ -1,3 +1,5 @@
+[[Home]]
+
 # Getting Started
 <details>
 * [[Basic Window Example]]
