@@ -88,7 +88,7 @@ Then we render our text to the screen by calling `DrawText(String text, int posi
 Lastly, we call the `EndDrawing()` method from the `Core` module to finish our rendering loop.
 
 > **NOTE**:
-> `ClearBackgroundColor(Color color)` and `DrawText(String text, int positionX, int positionY, int fontSize, Color fontColor)` take a Raylib color object as a parameter. You can define a custom Color by calling the constructor `Color(int r, int g, int b, int a)` or use a [predefined color]().
+> `ClearBackgroundColor(Color color)` and `DrawText(String text, int positionX, int positionY, int fontSize, Color fontColor)` take a Raylib color object as a parameter. You can define a custom Color by calling the constructor `Color(int r, int g, int b, int a)` or use a [predefined color](https://github.com/CreedVI/Raylib-J/wiki/Color).
 
 Finally, we close out our loop, our main method, and our class:
 ```java
