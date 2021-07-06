@@ -7,6 +7,7 @@ Vector2 position = new Vector2();
 ```
 Results in a `Vector2` with the value of 0, 0 
 
+---
 
 `Vector2(float x, float y)`
 ```java
@@ -22,6 +23,7 @@ position.setX(53);
 ```
 Sets the value of `x` to 53
 
+---
 
 `setY(float y)`
 ```java
@@ -29,6 +31,7 @@ position.setY(326);
 ```
 Sets the value of `y` to 326
 
+---
 
 `getX()`
 ```java
@@ -36,6 +39,7 @@ position.getX();
 ```
 Returns the value of `x` 
 
+---
 
 `getY()`
 ```java
