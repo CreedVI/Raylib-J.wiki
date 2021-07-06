@@ -1,5 +1,3 @@
-# Color
-
 The Color class is used to create a custom Color data structure or to use a statically predefined Color. 
 
 ## Constructors:
