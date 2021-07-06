@@ -7,6 +7,8 @@ Color myColour = new Color();
 ```
 Results in a Color with an RGBA value of 0, 0, 0, 255.
 
+---
+
 `Color(int r, int g, int b, int a)`
 ```java
 Color myColour = new Color(66,66,66 255);
@@ -21,12 +23,16 @@ myColour.toString();
 ```
 Returns a String with a value of `66, 66, 66, 255`
 
+---
+
 `getR()`- Returns the value of `R`
 ```java
 Color myColour = new Color(66,66,66, 255);
 myColour.getR();
 ```
 Returns `66`.
+
+---
 
 `getG()`- Returns the value of `G`
 ```java
@@ -35,12 +41,16 @@ myColour.getG();
 ```
 Returns `44`.
 
+---
+
 `getB()`- Returns the value of `B`
 ```java
 Color myColour = new Color(53,67,55, 255);
 myColour.getB();
 ```
 Returns `55`.
+
+---
 
 `getA()`- Returns the value of `A`
 ```java
@@ -49,11 +59,15 @@ myColour.getA();
 ```
 Returns `255`.
 
+---
+
 `setR()`
 ```java
 myColor.setR(55);
 ```
 Sets the value of `R` to `55`
+
+---
 
 `setG()`
 ```java
@@ -61,11 +75,15 @@ myColor.setG(33);
 ```
 Sets the value of `G` to `33`
 
+---
+
 `setB()`
 ```java
 myColor.setB(97);
 ```
 Sets the value of `B` to `97`
+
+---
 
 `setA()`
 ```java
