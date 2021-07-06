@@ -1,0 +1,52 @@
+The `Vector3` data structure is used to store three floats as an `x, y, z` coordinate trio.
+
+## Constructors
+`Vector3()`
+```java
+Vector3 position = new Vector3();
+```
+Results in a `Vector3` with the value of `0, 0, 0`
+
+`Vector3(float x, float y, float z)`
+```java
+Vector3 position = new Vector3(55, 67.4f, 4.3f);
+```
+Results in a `Vector3` with the value of `55, 67.4f, 4.3f`
+
+## Methods
+`setX(float x)`
+```java
+position.setX(53);
+```
+Sets the value of `x` to 53
+
+`setY(float y)`
+```java
+position.setY(326);
+```
+Sets the value of `y` to 326
+
+`setZ(float z)`
+```java
+position.setZ(33);
+```
+Sets the value of `z` to 33
+
+`getX()`
+```java
+position.getX();
+```
+Returns the value of `x` 
+
+`getY()`
+```java
+position.getY();
+```
+Returns the value of `y`
+
+
+`getZ()`
+```java
+position.getZ();
+```
+Returns the value of `z`
