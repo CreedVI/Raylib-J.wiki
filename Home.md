@@ -9,3 +9,5 @@
 #### This section contains reference pages for custom data structures.
 
 * [[Color]]
+* [[Vector2]]
+* [[Vector3]]
