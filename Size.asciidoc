@@ -1,0 +1,48 @@
+The `Size` data structure is used to store two integers as an `width, height` pair.
+
+## Constructors
+`Size()`
+```java
+Size Screen = new Size();
+```
+Results in a `Size` with the value of `0, 0`
+
+---
+
+`Size(int width, int height)`
+```java
+Size Screen = new Size(1920, 1080);
+```
+Results in a `Size` with the value of `1920, 1080`
+
+## Methods
+`setWidth(int width)`
+```java
+Screen.setWidth(7788)
+```
+Sets the value of `width` to 7788
+
+---
+
+`setHeight(int height)`
+```java
+Screen.setHeight(326);
+```
+Sets the value of `height` to 326
+
+---
+
+`getWidth()`
+```java
+Screen.getWidth();
+```
+Returns the value of `width` 
+
+---
+
+`getHeight()`
+```java
+Screen.getHeight();
+```
+Returns the value of `height`
+
