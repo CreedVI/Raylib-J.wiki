@@ -6,8 +6,11 @@
 </details>
 
 # Reference
-<details><summary>Data Structures</summary>
+<details><summary>RayMath</summary>
 * [[Color]]
+* [[Point]]
+* [[Size]]
 * [[Vector2]]
 * [[Vector3]]
+* [[Vector4]]
 </details>
