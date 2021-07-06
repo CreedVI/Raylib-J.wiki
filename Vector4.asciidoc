@@ -1,4 +1,4 @@
-The `Vector4` data structure is used to store fourfloats as an `x, y, z, w` coordinate quartet.
+The `Vector4` data structure is used to store four floats as an `x, y, z, w` coordinate quartet.
 
 ## Constructors
 `Vector4()`
