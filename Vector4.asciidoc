@@ -7,6 +7,8 @@ Vector4 quad = new Vector4();
 ```
 Results in a `Vector4` with the value of `0, 0, 0, 0`
 
+---
+
 `Vector4(float x, float y, float z, float w)`
 ```java
 Vector4 position = new Vector4(55, 67.4f, 4.3f, 5);
@@ -20,11 +22,15 @@ quad.setX(53);
 ```
 Sets the value of `x` to 53
 
+---
+
 `setY(float y)`
 ```java
 quad.setY(326);
 ```
 Sets the value of `y` to 326
+
+---
 
 `setZ(float z)`
 ```java
@@ -32,11 +38,15 @@ quad.setZ(33);
 ```
 Sets the value of `z` to 33
 
+---
+
 `setW(float w)`
 ```java
 quad.setW(6);
 ```
 Sets the value of `w` to 6
+
+---
 
 `getX()`
 ```java
@@ -44,18 +54,23 @@ quad.getX();
 ```
 Returns the value of `x` 
 
+---
+
 `getY()`
 ```java
 quad.getY();
 ```
 Returns the value of `y`
 
+---
 
 `getZ()`
 ```java
 quad.getZ();
 ```
 Returns the value of `z`
+
+---
 
 `getW()`
 ```java
