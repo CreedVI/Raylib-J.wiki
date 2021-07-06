@@ -6,7 +6,7 @@
 </details>
 
 # Reference
-<details><summary>RayMath</summary>
+<details><summary>Core</summary>
   <ul> [[Color]] </ul>
 </details>
 <details><summary>RayMath</summary>
