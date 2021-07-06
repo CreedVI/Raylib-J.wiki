@@ -8,6 +8,15 @@
 ## Reference
 #### This section contains reference pages for custom data structures.
 
-* [[Color]]
-* [[Vector2]]
-* [[Vector3]]
+* Core
+  * [[Color]]
+* RayMath
+  * [[Size]]
+  * [[Point]]
+  * [[Vector2]]
+  * [[Vector3]]
+  * [[Vector4]]
+  * [[Quaternion]]
+  * [[Float3]]
+  * [[Float16]]
+  * [[Matrix]]
