@@ -7,7 +7,12 @@
 
 # Reference
 <details><summary>Core</summary>
+  <ul> [[Camera2D]] </ul>
+  <ul> [[Camera3D]] </ul>
+  <ul> [[CameraData]] </ul>
   <ul> [[Color]] </ul>
+  <ul> [[Ray]] </ul>
+  <ul> [[RayHitInfo]] </ul>
 </details>
 <details><summary>RayMath</summary>
    <ul> [[Size]] </ul>
