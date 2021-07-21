@@ -1,8 +1,8 @@
 [[Home]]
 
 # Getting Started
-<details>
-* [[Basic Window Example]]
+<details><summary> Core </summary>
+  <ul> [[Basic Window Example]] </ul>
 </details>
 
 # Reference
