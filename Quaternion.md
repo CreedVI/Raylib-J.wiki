@@ -1,4 +1,4 @@
-The `Qaternion` data structure is used to store four floats as an `x, y, z, w` coordinate quartet. `Quaternion` is identical to `[Vector4](https://github.com/CreedVI/Raylib-J/wiki/Vector4)` and should be used over `Vector4` when performing Qaternion operations.
+The `Qaternion` data structure is used to store four floats as an `x, y, z, w` coordinate quartet. `Quaternion` is identical to [Vector4](https://github.com/CreedVI/Raylib-J/wiki/Vector4) and should be used over `Vector4` when performing Qaternion operations.
 
 ## Constructors
 `Qaternion()`
