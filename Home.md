@@ -4,6 +4,7 @@
 #### This section discusses the basic usage of the v0.1-alpha release and assumes you know how to include the Raylib-J .jar file in your project.
 
 * [[Basic Window Example]]
+* [[Keyboard Input Example]]
 
 ## Reference
 <ul><details> <summary>Data Structures</summary>
