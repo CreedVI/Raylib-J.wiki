@@ -3,6 +3,7 @@
 # Getting Started
 <details><summary> Core </summary>
   <ul> [[Basic Window Example]] </ul>
+  <ul> [[Keyboard Input Example]] </ul>
 </details>
 
 # Reference
