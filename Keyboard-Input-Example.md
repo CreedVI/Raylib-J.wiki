@@ -1,8 +1,8 @@
 ## Taking a look at basic user input
 
-The standard [Raylib Examples](http://www.raylib.com/examples.html) are included in the Raylib-J .jar and can be viewed from the github repo [here](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples). For this I'll be breaking down the example [InputKeys.java](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples/core/InputKeys.java) and explaining as we go.
+The standard [Raylib Examples](http://www.raylib.com/examples.html) are provided in the [Raylib-J Examples github repo](https://github.com/CreedVI/Raylib-J-Examples). For this I'll be breaking down the example [InputKeys.java](https://github.com/CreedVI/Raylib-J-Examples/blob/main/src/core/InputKeys.java) and explaining as we go.
 
-If you have not read through the breakdown of the [Basic Window Example](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples/core/WindowTest.java) I'd recommend doing that first.
+If you have not read through the breakdown of the [Basic Window Example](https://github.com/CreedVI/Raylib-J/wiki/Basic-Window-Example) I'd recommend doing that first.
 
 <hr>
 
@@ -10,7 +10,7 @@ If you have not read through the breakdown of the [Basic Window Example](https:/
 The following is the code I'll be referencing:
 
 ```java
-package com.creedvi.raylib.java.examples.core;
+package core;
 
 import com.creedvi.raylib.java.rlj.Raylib;
 import com.creedvi.raylib.java.rlj.core.Color;
@@ -103,7 +103,7 @@ Next we begin our game loop.
         while(!rlj.core.WindowShouldClose()){
 ```
 
-As mentioned in the [Basic Window Example](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples/core/WindowTest.java) the game loop is split into halves. First we will take a look at the update portion:
+As mentioned in the [Basic Window Example breakdown](https://github.com/CreedVI/Raylib-J/wiki/Basic-Window-Example) the game loop is split into halves. First we will take a look at the update portion:
 
 ```java
 if (rlj.core.IsKeyDown(KEY_RIGHT)){
