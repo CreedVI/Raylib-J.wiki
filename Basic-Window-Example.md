@@ -1,6 +1,6 @@
 ## Taking a look at a simple Raylib-J Program
 
-The standard [Raylib Examples](http://www.raylib.com/examples.html) are included in the Raylib-J .jar and can be viewed from the github repo [here](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples). For this I'll be breaking down the example [WindowTest.java](https://github.com/CreedVI/Raylib-J/blob/main/src/com/creedvi/raylib/java/examples/core/WindowTest.java) and explaining as we go.
+The standard [Raylib Examples](http://www.raylib.com/examples.html) are provided in the [Raylib-J Examples github repo](https://github.com/CreedVI/Raylib-J-Examples). For this I'll be breaking down the example [WindowTest.java](https://github.com/CreedVI/Raylib-J-Examples/blob/main/src/core/BasicWindow.java) and explaining as we go.
 
 <hr>
 
@@ -8,10 +8,12 @@ The standard [Raylib Examples](http://www.raylib.com/examples.html) are included
 The following is the code I'll be referencing:
 
 ```java
-package com.creedvi.raylib.java.examples.core;
+package core;
 
 import com.creedvi.raylib.java.rlj.Raylib;
 import com.creedvi.raylib.java.rlj.core.Color;
+
+//Header comment omitted for brevity
 
 public class WindowTest{
 
@@ -35,7 +37,7 @@ public class WindowTest{
 
 First we have our package, imports, class, and main method:
 ```java
-package com.creedvi.raylib.java.examples.core;
+package core;
 
 import com.creedvi.raylib.java.rlj.Raylib;
 import com.creedvi.raylib.java.rlj.core.Color;
